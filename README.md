@@ -9,9 +9,6 @@ university project: spam classifier for discord/ ml bot
 ## Структура проекта
 * `src/` — исходный код.
     * `labeling.py` — скрипт первичной обработки сырых логов.
-* `data/` — папка для данных (игнорируется Git).
-    * `raw/` — сырые выгрузки от DiscordChatExporter.
-    * `processed/` — очищенные данные для разметки.
 
 
  ## Постановка задачи
